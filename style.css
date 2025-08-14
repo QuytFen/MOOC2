@@ -1,0 +1,60 @@
+/* Skip link */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.skip-link:focus {
+  position: static;
+  width: auto;
+  height: auto;
+  padding: 10px;
+  background: yellow;
+  border: 2px solid black;
+}
+
+/* Navigation */
+.nav {
+  display: flex;
+  list-style: none;
+  background-color: #333;
+  margin: 0;
+  padding: 0;
+}
+.nav li {
+  margin: 0;
+}
+.nav a {
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+}
+.nav a:hover {
+  background-color: #555;
+  transition: 0.3s;
+}
+
+/* Images styling (box model) */
+img {
+  border: 3px solid #ccc;
+  padding: 5px;
+  border-radius: 10px;
+  margin: 10px;
+  max-width: 100%;
+}
+
+/* Grid gallery */
+.grid-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+/* nth-child example */
+.grid-gallery img:nth-child(odd) {
+  border-radius: 50%;
+}
